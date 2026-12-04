@@ -40,7 +40,7 @@ http://103.185.24.134:3001/NICK/index.m3u8
 ═══════════════════Tata Play══════════════════════════════════════
 #EXTINF:-1 group-title="FW" tvg-name="POGO2.TPLAY",POGO2.TPLAY
 #EXTVLCOPT:http-user-agent=VLC/3.0.20
-https://playlistgen-rkdyiptv.pages.dev/api/rkdyiptv/playlist.m3u?action=stream&d=eyJpIjoiMjUwIiwicCI6ImYyNTJhOWM3ZDEyYjNhNzYiLCJlIjoxNzk2Mzg5ODY0OTE1LCJzIjoyMDc5MCwiaCI6ImNjOThlODVmODY4MmVkMjIxNzAyIn0
+https://playlistgen-rkdyiptv.pages.dev/api/rkdyiptv/playlist.m3u?action=stream&d=eyJpIjoiMjUwIiwicCI6ImYyNTJhOWM3ZDEyYjNhNzYiLCJlIjoxNzk2NDg2OTM5NTQ0LCJzIjoyMDc5MSwiaCI6IjE0MDRkMGVhMmI3ZmI3ZDM4YmY5In0
 #EXTINF:-1 tvg-name="Cartoon Network HD+ TPLAY" tvg-logo="PUBLIC_LOGO_URL" group-title="Tplay",Cartoon Network HD+ TPLAY
 #EXTGRP:Tplay
 http://103.174.195.62:8000/play/a0db
