@@ -38,6 +38,9 @@ http://103.185.24.134:3001/CartoonNetwork/index.m3u8
 #EXTINF:-1 tvg-name="NICK.1080p" group-title="Sun direct",NICK.1080p
 http://103.185.24.134:3001/NICK/index.m3u8
 ═══════════════════Tata Play══════════════════════════════════════
+#EXTINF:-1 group-title="FW" tvg-name="POGO2.TPLAY",POGO2.TPLAY
+#EXTVLCOPT:http-user-agent=VLC/3.0.20
+https://playlistgen-rkdyiptv.pages.dev/api/rkdyiptv/playlist.m3u?action=stream&d=eyJpIjoiMjUwIiwicCI6ImYyNTJhOWM3ZDEyYjNhNzYiLCJlIjoxNzk2Mzg5ODY0OTE1LCJzIjoyMDc5MCwiaCI6ImNjOThlODVmODY4MmVkMjIxNzAyIn0
 #EXTINF:-1 tvg-name="Cartoon Network HD+ TPLAY" tvg-logo="PUBLIC_LOGO_URL" group-title="Tplay",Cartoon Network HD+ TPLAY
 #EXTGRP:Tplay
 http://103.174.195.62:8000/play/a0db
@@ -59,7 +62,7 @@ http://103.174.195.62:8000/play/a044
 http://103.174.195.62:8000/play/a0ch
 #EXTINF:-1 tvg-name="Nick Jr. TPLAY" tvg-logo="PUBLIC_LOGO_URL" group-title="Tplay",Nick Jr. TPLAY
 http://103.174.195.62:8000/play/a02d
-#EXTINF:-1 tvg-name="Pogo TPLAY" tvg-logo="PUBLIC_LOGO_URL" group-title="Tplay",Pogo TPLAY
+#EXTINF:-1 tvg-name="Pogo TPLAY" tvg-logo="http://tatatv.cc/stalker_portal/misc/logos/320/11582.png" group-title="Tplay",Pogo TPLAY
 http://103.174.195.62:8000/play/a0dp
 #EXTINF:-1 tvg-name="SONY YAY! TPLAY" tvg-logo="PUBLIC_LOGO_URL" group-title="Tplay",SONY YAY! TPLAY
 http://103.174.195.62:8000/play/a0ei
