@@ -33,7 +33,15 @@ http://59.103.38.46:8000/play/a052/index.m3u8
 https://bdix.spidy.online/MAC/SBHGOLD/play.php?id=281410
 #EXTINF:-1 group-title="Sun direct",Cartoon Network.Hd.1080p
 http://103.185.24.134:3001/CartoonNetwork/index.m3u8
-══════════════════════Airtel═══════════════════════════
+══════════════════════2 TPLAY═══════════════════════════
+#EXTINF:-1 tvg-id="759" tvg-name="NICK HD 2TPLAY." tvg-logo="https://mini.allinonereborn.site/kiwi/assets/aio_tv_logo.png" group-title="2 TPLAY"
+https://mini.allinonereborn.site/kiwi/live.php?id=71706&vtoken=&e=.m3u8
+#EXTINF:-1 tvg-id="794" tvg-name="DISNEY HD 2 TPLAY" tvg-logo="https://mini.allinonereborn.site/kiwi/assets/aio_tv_logo.png" group-title="2 TPLAY",
+https://mini.allinonereborn.site/kiwi/live.php?id=71707&vtoken=&e=.m3u8
+#EXTINF:-1 tvg-id="795" tvg-name="CARTOON NETWORK  2 TPLAY" tvg-logo="https://mini.allinonereborn.site/kiwi/assets/aio_tv_logo.png" group-title="2 TPLAY",
+https://mini.allinonereborn.site/kiwi/live.php?id=71708&vtoken=&e=.m3u8
+#EXTINF:-1 tvg-id="796" tvg-name="POGO  2 TPLAY" tvg-logo="https://mini.allinonereborn.site/kiwi/assets/aio_tv_logo.png" group-title="2 TPLAY"
+https://mini.allinonereborn.site/kiwi/live.php?id=71709&vtoken=&e=.m3u8
 ═════════════════════TataPlay═════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════ 
 #EXTINF:-1 tvg-name="NICK.1080p" group-title="Sun direct",NICK.1080p
 http://103.185.24.134:3001/NICK/index.m3u8
