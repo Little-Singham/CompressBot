@@ -15,24 +15,8 @@ http://datahub11.com:8080/live/1Aoen7elp5/IgMJ60tmAa/355286.ts
 #EXTINF:-1 tvg-name="Disney Channel HD" group-title="Channel 1",Disney Channel HD
 http://datahub11.com:8080/live/9480808/9480808/19741.ts 
 ▬▬▬▬▬▬▬▬▬▬▬▬Sun Direct▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬
-#EXTINF:-1 tvg-id="HosannaTV.in@Tamil" group-title="Sun direct",Hungama.1080p
-http://103.185.24.134:3001/HUNGAMA/index.m3u8
-#EXTINF:-1 group-title="Sun direct",SuperHungama.1080p
-http://103.185.24.134:3001/SUPER-HUNGAMA/index.m3u8
-#EXTINF:-1 tvg-id="ETVBalBharat.in@SD" group-title="Sun direct",ETV.Bal.Bharat.1080p
-http://103.185.24.134:3001/ETV-BAL-BHARAT/index.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.in@SD" group-title="Sun direct",Nick.1080p
-http://103.185.24.134:3001/NICK/index.m3u8
-#EXTINF:-1 tvg-id="Sonic.in@SD" group-title="Sun direct",Sonic.1080p
-http://103.185.24.134:3001/SONIC/index.m3u8
-#EXTINF:-1 tvg-id="NickJr.in@SD" group-title="Sun direct",Nick.Jr.1080p
-http://103.185.24.134:3001/NICK-JR/index.m3u8
-#EXTINF:-1 tvg-id="MNX.in@SD" group-title="Sun direct",MNX
-http://59.103.38.46:8000/play/a052/index.m3u8
 #EXTINF:-1 tvg-name="Pogo.1080p" group-title="Sun direct",Pogo.1080p
 https://bdix.spidy.online/MAC/SBHGOLD/play.php?id=281410
-#EXTINF:-1 group-title="Sun direct",Cartoon Network.Hd.1080p
-http://103.185.24.134:3001/CartoonNetwork/index.m3u8
 ══════════════════════2 TPLAY═══════════════════════════
 #EXTINF:-1 tvg-id="759" tvg-name="NICK HD 2TPLAY." tvg-logo="https://mini.allinonereborn.site/kiwi/assets/aio_tv_logo.png" group-title="2 TPLAY"
 https://mini.allinonereborn.site/kiwi/live.php?id=71706&vtoken=&e=.m3u8
