@@ -71,18 +71,8 @@ http://103.174.195.62:8000/play/a02g
 #EXTINF:-1 tvg-name="Super Hungama TPLAY" tvg-logo="PUBLIC_LOGO_URL" group-title="Tplay",Super Hungama TPLAY
 http://103.174.195.62:8000/play/a0g3
 ═════════════════════════════════FW
-#EXTINF:-1 tvg-id="11639" tvg-logo="http://tatatv.cc/stalker_portal/misc/logos/320/11555.png" group-title="FW",DISNEY CHANNEL FW
-https://mini.allinonereborn.site/tatatv/tattitv.php?id=11639
-#EXTINF:-1 tvg-id="11646" tvg-logo="http://tatatv.cc/stalker_portal/misc/logos/320/11562.jpg" group-title="FW",HUNGAMA FW
-https://mini.allinonereborn.site/tatatv/tattitv.php?id=11646
-#EXTINF:-1 tvg-id="11709" tvg-logo="http://tatatv.cc/stalker_portal/misc/logos/320/11625.jpg" group-title="FW",CARTOON NETWORK FW
-https://mini.allinonereborn.site/tatatv/tattitv.php?id=11709
-#EXTINF:-1 tvg-id="11640" tvg-logo="http://tatatv.cc/stalker_portal/misc/logos/320/11556.jpg" group-title="FW",DISNEY JUNIOR FW
-https://mini.allinonereborn.site/tatatv/tatartvnew.php?id=11640
-#EXTINF:-1 tvg-id="11666" tvg-logo="http://tatatv.cc/stalker_portal/misc/logos/320/11582.png" group-title="FW",POGO FW
-https://mini.allinonereborn.site/tatatv/tattitv.php?id=11666
-#EXTINF:-1 tvg-id="77032" tvg-logo="http://tatatv.cc/stalker_portal/misc/logos/320/74717.png" group-title="FW",SUPER HUNGAMA FW
-https://mini.allinonereborn.site/tatatv/tattitv.php?id=77032
+#EXTINF:-1 tvg-id="11639" tvg-logo="http://tatatv.cc/stalker_portal/misc/logos/320/11555.png" group-title="FW" , POGO.FW
+https://mini.allinonereborn.site/tatatv/live.php?id=11582&vtoken=&e=.m3u8
 ================================KDS▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬
 #EXTINF: -1 tvg-id="Animax" tvg-logo="https://tataprime.wordpress.com/wp-content/uploads/2024/07/20240707_1001225329215954789331277.png" group-title="Kids" , Animax
 https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playlist/amg02159-kcglobal-animax-samsungin/playlist.m3u8
@@ -157,3 +147,44 @@ http://223.25.71.211:5001/live/3467.m3u8
 #EXTINF:-1 tvg-id="3537" tvg-name="Duck TV" tvg-logo="http://223.25.71.211:5001/jtvimage/DuckTV.png" tvg-language="English" group-title="Kids",Duck TV
 #EXTGRP:Kids
 http://223.25.71.211:5001/live/key/3537
+
+#EXTINF:-1 tvg-id="2154" tvg-name="DISCOVERY KIDS HINDI" tvg-logo="https://mini.allinonereborn.site/tatatv/api.php?action=getLogo&f=558.png" group-title="HINDI - TV",DISCOVERY KIDS HINDI
+https://mini.allinonereborn.site/tatatv/live.php?id=558&vtoken=&e=.m3u8
+#EXTINF:-1 tvg-id="2180" tvg-name="HUNGAMA TV" tvg-logo="https://mini.allinonereborn.site/tatatv/api.php?action=getLogo&f=11562.jpg" group-title="HINDI - TV",HUNGAMA TV
+https://mini.allinonereborn.site/tatatv/live.php?id=11562&vtoken=&e=.m3u8
+#EXTINF:-1 tvg-id="2209" tvg-name="BABY TV 4K" tvg-logo="https://mini.allinonereborn.site/tatatv/api.php?action=getLogo&f=11622.jpg" group-title="HINDI - TV",BABY TV 4K
+https://mini.allinonereborn.site/tatatv/live.php?id=11622&vtoken=&e=.m3u8
+#EXTINF:-1 tvg-id="2210" tvg-name="CARTOON NETWORK HD+" tvg-logo="https://mini.allinonereborn.site/tatatv/api.php?action=getLogo&f=11625.jpg" group-title="HINDI - TV",CARTOON NETWORK HD+
+https://mini.allinonereborn.site/tatatv/live.php?id=11625&vtoken=&e=.m3u8
+#EXTINF:-1 tvg-id="2211" tvg-name="CARTOON NETWORK HINDI" tvg-logo="https://mini.allinonereborn.site/tatatv/api.php?action=getLogo&f=11549.png" group-title="HINDI - TV",CARTOON NETWORK HINDI
+https://mini.allinonereborn.site/tatatv/live.php?id=11549&vtoken=&e=.m3u8
+#EXTINF:-1 tvg-id="2212" tvg-name="DISNEY JUNIOR HINDI" tvg-logo="https://mini.allinonereborn.site/tatatv/api.php?action=getLogo&f=11556.jpg" group-title="HINDI - TV",DISNEY JUNIOR HINDI
+https://mini.allinonereborn.site/tatatv/live.php?id=11556&vtoken=&e=.m3u8
+#EXTINF:-1 tvg-id="2213" tvg-name="DISNEY JUNIOR ENG INDIA" tvg-logo="https://mini.allinonereborn.site/tatatv/api.php?action=getLogo&f=808.jpg" group-title="HINDI - TV",DISNEY JUNIOR ENG INDIA
+https://mini.allinonereborn.site/tatatv/live.php?id=808&vtoken=&e=.m3u8
+#EXTINF:-1 tvg-id="2214" tvg-name="MARVEL KIDS HINDI 4K" tvg-logo="https://mini.allinonereborn.site/tatatv/api.php?action=getLogo&f=11565.png" group-title="HINDI - TV",MARVEL KIDS HINDI 4K
+https://mini.allinonereborn.site/tatatv/live.php?id=11565&vtoken=&e=.m3u8
+#EXTINF:-1 tvg-id="2215" tvg-name="NICK HINDI" tvg-logo="https://mini.allinonereborn.site/tatatv/api.php?action=getLogo&f=11578.png" group-title="HINDI - TV",NICK HINDI
+https://mini.allinonereborn.site/tatatv/live.php?id=11578&vtoken=&e=.m3u8
+#EXTINF:-1 tvg-id="2216" tvg-name="NICK JUNIOR ENG INDIA HD" tvg-logo="https://mini.allinonereborn.site/tatatv/api.php?action=getLogo&f=11579.png" group-title="HINDI - TV",NICK JUNIOR ENG INDIA HD
+https://mini.allinonereborn.site/tatatv/live.php?id=11579&vtoken=&e=.m3u8
+#EXTINF:-1 tvg-id="2217" tvg-name="NICKELODEON HD+" tvg-logo="https://mini.allinonereborn.site/tatatv/api.php?action=getLogo&f=11640.png" group-title="HINDI - TV",NICKELODEON HD+
+https://mini.allinonereborn.site/tatatv/live.php?id=11640&vtoken=&e=.m3u8
+#EXTINF:-1 tvg-id="2218" tvg-name="PEPPA PIG HINDI HD" tvg-logo="https://mini.allinonereborn.site/tatatv/api.php?action=getLogo&f=10743.jpg" group-title="HINDI - TV",PEPPA PIG HINDI HD
+https://mini.allinonereborn.site/tatatv/live.php?id=10743&vtoken=&e=.m3u8
+#EXTINF:-1 tvg-id="2219" tvg-name="POGO HINDI" tvg-logo="https://mini.allinonereborn.site/tatatv/api.php?action=getLogo&f=11582.png" group-title="HINDI - TV",POGO HINDI
+https://mini.allinonereborn.site/tatatv/live.php?id=11582&vtoken=&e=.m3u8
+#EXTINF:-1 tvg-id="2220" tvg-name="SONIC HINDI" tvg-logo="https://mini.allinonereborn.site/tatatv/api.php?action=getLogo&f=11583.png" group-title="HINDI - TV",SONIC HINDI
+https://mini.allinonereborn.site/tatatv/live.php?id=11583&vtoken=&e=.m3u8
+#EXTINF:-1 tvg-id="2221" tvg-name="WOW KIDZ HINDI" tvg-logo="https://mini.allinonereborn.site/tatatv/api.php?action=getLogo&f=11674.jpg" group-title="HINDI - TV",WOW KIDZ HINDI
+https://mini.allinonereborn.site/tatatv/live.php?id=11674&vtoken=&e=.m3u8
+#EXTINF:-1 tvg-id="2222" tvg-name="SONY YAY USA" tvg-logo="https://mini.allinonereborn.site/tatatv/api.php?action=getLogo&f=2719.jpg" group-title="HINDI - TV",SONY YAY USA
+https://mini.allinonereborn.site/tatatv/live.php?id=2719&vtoken=&e=.m3u8
+#EXTINF:-1 tvg-id="2224" tvg-name="KIDS DISNEY INTERNATIONAL HD" tvg-logo="https://mini.allinonereborn.site/tatatv/api.php?action=getLogo&f=848.png" group-title="HINDI - TV",KIDS DISNEY INTERNATIONAL HD
+https://mini.allinonereborn.site/tatatv/live.php?id=848&vtoken=&e=.m3u8
+#EXTINF:-1 tvg-id="2225" tvg-name="KIDS NICK HD+" tvg-logo="https://mini.allinonereborn.site/tatatv/api.php?action=getLogo&f=996.jpg" group-title="HINDI - TV",KIDS NICK HD+
+https://mini.allinonereborn.site/tatatv/live.php?id=996&vtoken=&e=.m3u8
+#EXTINF:-1 tvg-id="4627" tvg-name="EPIC KIDS" tvg-logo="https://mini.allinonereborn.site/tatatv/api.php?action=getLogo&f=74808.jpg" group-title="HINDI - TV",EPIC KIDS
+https://mini.allinonereborn.site/tatatv/live.php?id=74808&vtoken=&e=.m3u8
+#EXTINF:-1 tvg-id="5560" tvg-name="SUPER HUNGAMA" tvg-logo="https://mini.allinonereborn.site/tatatv/api.php?action=getLogo&f=74717.png" group-title="HINDI - TV",SUPER HUNGAMA
+https://mini.allinonereborn.site/tatatv/live.php?id=74717&vtoken=&e=.m3u8
