@@ -17,7 +17,16 @@ http://datahub11.com:8080/live/9480808/9480808/19741.ts
 ▬▬▬▬▬▬▬▬▬▬▬▬Sun Direct▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬
 #EXTINF:-1 tvg-name="Pogo.1080p" group-title="Sun direct",Pogo.1080p
 https://bdix.spidy.online/MAC/SBHGOLD/play.php?id=281410
-══════════════════════2 TPLAY═══════════════════════════
+#EXTINF:-1 group-title="2TPLAY",Disney Channel HD 2 TPLAY
+http://58.147.140.106:8000/play/a0f3/index.m3u8
+#EXTINF:-1 group-title="2TPLAY",Disney International HD - 2TPLAY
+http://58.147.140.106:8000/play/a0bi/index.m3u8
+#EXTINF:-1 group-title="2TPLAY",Disney Junior2TPLAY
+http://58.147.140.106:8000/play/a0ld/index.m3u8
+#EXTINF:-1 group-title="2TPLAY",Hungama 2TPLAY
+http://58.147.140.106:8000/play/a0jr/index.m3u8
+#EXTINF:-1 tvg-name="ETV Bal Bharat 2TPLAY" group-title="2TPLAY",ETV Bal Bharat 2TPLAY
+http://datahub11.com:8080/live/1Aoen7elp5/IgMJ60tmAa/355286.ts
 #EXTINF:-1 tvg-id="759" tvg-name="NICK HD 2TPLAY." tvg-logo="https://mini.allinonereborn.site/kiwi/assets/aio_tv_logo.png" group-title="2 TPLAY"
 https://mini.allinonereborn.site/kiwi/live.php?id=71706&vtoken=&e=.m3u8
 #EXTINF:-1 tvg-id="794" tvg-name="DISNEY HD 2 TPLAY" tvg-logo="https://mini.allinonereborn.site/kiwi/assets/aio_tv_logo.png" group-title="2 TPLAY",
