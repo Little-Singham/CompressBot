@@ -111,3 +111,9 @@ https://mini.allinonereborn.site/tatatv/live.php?id=996&vtoken=&e=.m3u8
 https://mini.allinonereborn.site/tatatv/live.php?id=74808&vtoken=&e=.m3u8
 #EXTINF:-1 tvg-id="5560" tvg-name="SUPER HUNGAMA IN" tvg-logo="https://mini.allinonereborn.site/tatatv/api.php?action=getLogo&f=74717.png" group-title="HINDI - TV",SUPER HUNGAMA IN
 https://mini.allinonereborn.site/tatatv/live.php?id=74717&vtoken=&e=.m3u8
+#EXTINF:-1 tvg-id="659" tvg-name="SAB TV HD" tvg-logo="https://mini.allinonereborn.site/kiwi/assets/aio_tv_logo.png" group-title="HINDI | TV",SAB TV HD
+https://mini.allinonereborn.site/kiwi/live.php?id=3084&vtoken=&e=.m3u8
+#EXTINF:-1 tvg-id="660" tvg-name="SAB TV BK" tvg-logo="https://mini.allinonereborn.site/kiwi/assets/aio_tv_logo.png" group-title="HINDI | TV",SAB TV BK
+https://mini.allinonereborn.site/kiwi/live.php?id=3085&vtoken=&e=.m3u8
+#EXTINF:-1 tvg-id="661" tvg-name="SAB TV UK" tvg-logo="https://mini.allinonereborn.site/kiwi/assets/aio_tv_logo.png" group-title="HINDI | TV",SAB TV UK
+https://mini.allinonereborn.site/kiwi/live.php?id=3083&vtoken=&e=.m3u8
