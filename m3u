@@ -25,16 +25,6 @@ http://58.147.140.106:8000/play/a0bi/index.m3u8
 http://58.147.140.106:8000/play/a0ld/index.m3u8
 #EXTINF:-1 group-title="2TPLAY",Hungama 2TPLAY
 http://58.147.140.106:8000/play/a0jr/index.m3u8
-#EXTINF:-1 tvg-name="ETV Bal Bharat 2TPLAY" group-title="2TPLAY",ETV Bal Bharat 2TPLAY
-http://datahub11.com:8080/live/1Aoen7elp5/IgMJ60tmAa/355286.ts
-#EXTINF:-1 tvg-id="759" tvg-name="NICK HD 2TPLAY." tvg-logo="https://mini.allinonereborn.site/kiwi/assets/aio_tv_logo.png" group-title="2 TPLAY"
-https://mini.allinonereborn.site/kiwi/live.php?id=71706&vtoken=&e=.m3u8
-#EXTINF:-1 tvg-id="794" tvg-name="DISNEY HD 2 TPLAY" tvg-logo="https://mini.allinonereborn.site/kiwi/assets/aio_tv_logo.png" group-title="2 TPLAY",
-https://mini.allinonereborn.site/kiwi/live.php?id=71707&vtoken=&e=.m3u8
-#EXTINF:-1 tvg-id="795" tvg-name="CARTOON NETWORK  2 TPLAY" tvg-logo="https://mini.allinonereborn.site/kiwi/assets/aio_tv_logo.png" group-title="2 TPLAY",
-https://mini.allinonereborn.site/kiwi/live.php?id=71708&vtoken=&e=.m3u8
-#EXTINF:-1 tvg-id="796" tvg-name="POGO  2 TPLAY" tvg-logo="https://mini.allinonereborn.site/kiwi/assets/aio_tv_logo.png" group-title="2 TPLAY"
-https://mini.allinonereborn.site/kiwi/live.php?id=71709&vtoken=&e=.m3u8
 ═════════════════════TataPlay═════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════ 
 #EXTINF:-1 tvg-name="NICK.1080p" group-title="Sun direct",NICK.1080p
 http://103.185.24.134:3001/NICK/index.m3u8
