@@ -25,9 +25,7 @@ http://58.147.140.106:8000/play/a0bi/index.m3u8
 http://58.147.140.106:8000/play/a0ld/index.m3u8
 #EXTINF:-1 group-title="2TPLAY",Hungama 2TPLAY
 http://58.147.140.106:8000/play/a0jr/index.m3u8
-═════════════════════TataPlay═════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════ 
-#EXTINF:-1 tvg-name="NICK.1080p" group-title="Sun direct",NICK.1080p
-http://103.185.24.134:3001/NICK/index.m3u8
+═════════════════════TataPlay══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
 ═══════════════════Tata Play══════════════════════════════════════
 #EXTINF:-1 group-title="FW" tvg-name="POGO2.TPLAY",POGO2.TPLAY
 #EXTVLCOPT:http-user-agent=VLC/3.0.20
@@ -61,10 +59,7 @@ http://103.174.195.62:8000/play/a0ei
 http://103.174.195.62:8000/play/a02g
 #EXTINF:-1 tvg-name="Super Hungama TPLAY" tvg-logo="PUBLIC_LOGO_URL" group-title="Tplay",Super Hungama TPLAY
 http://103.174.195.62:8000/play/a0g3
-═════════════════════════════════FW
-#EXTINF:-1 tvg-id="11639" tvg-logo="http://tatatv.cc/stalker_portal/misc/logos/320/11555.png" group-title="FW" , POGO.FW
-https://mini.allinonereborn.site/tatatv/live.php?id=11582&vtoken=&e=.m3u8
-
+═════════════════════════════════HINDI - TV Airtel IN
 #EXTINF:-1 tvg-id="2154" tvg-name="DISCOVERY KIDS HINDI IN" tvg-logo="https://mini.allinonereborn.site/tatatv/api.php?action=getLogo&f=558.png" group-title="HINDI - TV",DISCOVERY KIDS HINDI
 https://mini.allinonereborn.site/tatatv/live.php?id=558&vtoken=&e=.m3u8
 #EXTINF:-1 tvg-id="2180" tvg-name="HUNGAMA TV" tvg-logo="https://mini.allinonereborn.site/tatatv/api.php?action=getLogo&f=11562.jpg" group-title="HINDI - TV",HUNGAMA TV
@@ -107,3 +102,37 @@ https://mini.allinonereborn.site/kiwi/live.php?id=3084&vtoken=&e=.m3u8
 https://mini.allinonereborn.site/kiwi/live.php?id=3085&vtoken=&e=.m3u8
 #EXTINF:-1 tvg-id="661" tvg-name="SAB TV UK" tvg-logo="https://mini.allinonereborn.site/kiwi/assets/aio_tv_logo.png" group-title="HINDI | TV",SAB TV UK
 https://mini.allinonereborn.site/kiwi/live.php?id=3083&vtoken=&e=.m3u8
+#EXTINF:-1 tvg-id="373067" tvg-name="SONY YAY INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/INDIA/SONY YAY.png" group-title="Airtel IN",SONY YAY INDIA
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=373067
+#EXTINF:-1 tvg-id="372993" tvg-name="POGO INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/Pogo_2004.png" group-title="Airtel IN",POGO INDIA
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=372993
+#EXTINF:-1 tvg-id="372986" tvg-name="DISNEY SD INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/INDIA/DISNEY SD.png" group-title="Airtel IN",DISNEY SD INDIA
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=372986
+#EXTINF:-1 tvg-id="372983" tvg-name="NICK PLUS HD INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/nichplus.png" group-title="Airtel IN",NICK PLUS HD INDIA
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=372983
+#EXTINF:-1 tvg-id="372979" tvg-name="DISNEY INTERNATIONAL HD INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/disneyinternational.png" group-title="Airtel IN",DISNEY INTERNATIONAL HD INDIA
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=372979
+#EXTINF:-1 tvg-id="372974" tvg-name="DISNEY XD INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/DisneyXD.png" group-title="Airtel IN",DISNEY XD INDIA
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=372974
+#EXTINF:-1 tvg-id="372972" tvg-name="CARTOON NETWORK INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/CNHD.png" group-title="Airtel IN",CARTOON NETWORK INDIA
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=372972
+#EXTINF:-1 tvg-id="372928" tvg-name="DISCOVERY KIDS INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/2016_Discovery_Kids_logo.svg.png" group-title="Airtel IN",DISCOVERY KIDS INDIA
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=372928
+#EXTINF:-1 tvg-id="1433165" tvg-name="DISNEY JUNIOR INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/HINDI INDIA/DISNEY JUNIOR.png" group-title="Airtel IN",DISNEY JUNIOR INDIA
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1433165
+#EXTINF:-1 tvg-id="1433211" tvg-name="HUNGAMA KIDS INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/HINDI INDIA/HUNGAMA KIDS.png" group-title="Airtel IN",HUNGAMA KIDS INDIA
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1433211
+#EXTINF:-1 group-title="2TPLAY",Disney Channel HD 2 TPLAY
+http://58.147.140.106:8000/play/a0f3/index.m3u8
+#EXTINF:-1 group-title="2TPLAY",Disney International HD - 2TPLAY
+http://58.147.140.106:8000/play/a0bi/index.m3u8
+#EXTINF:-1 group-title="2TPLAY",Disney Junior2TPLAY
+http://58.147.140.106:8000/play/a0ld/index.m3u8
+#EXTINF:-1 group-title="2TPLAY",Hungama 2TPLAY
+http://58.147.140.106:8000/play/a0jr/index.m3u8
+#EXTINF:-1 tvg-name="ETV Bal Bharat 2TPLAY" group-title="2TPLAY",ETV Bal Bharat 2TPLAY
+http://datahub11.com:8080/live/1Aoen7elp5/IgMJ60tmAa/355286.ts
+#EXTINF:-1 group-title="2TPLAY",Nick HD+ 2TPLAY
+http://58.147.140.106:8000/play/a0jp/index.m3u8
+#EXTINF:-1 group-title="2TPLAY",SONY YAY!.2TPLAY
+http://58.147.140.106:8000/play/a0is/index.m3u8
