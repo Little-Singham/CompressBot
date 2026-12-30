@@ -1,4 +1,158 @@
 #EXTM3U
+#EXTINF:-1 group-title="TataPlay",&Xplor HD 3TPLAY
+http://103.174.195.62:8000/play/a0ce
+#EXTINF:-1 group-title="TataPlay",&pictures HD 3TPLAY
+http://103.174.195.62:8000/play/a053
+#EXTINF:-1 group-title="TataPlay",&tv HD 3TPLAY
+http://103.174.195.62:8000/play/a009
+#EXTINF:-1 group-title="TataPlay",Animal Planet HD 3TPLAY
+http://103.174.195.62:8000/play/a0cx
+#EXTINF:-1 group-title="TataPlay",Bloomberg Television 3TPLAY
+http://103.174.195.62:8000/play/a0hs
+#EXTINF:-1 group-title="TataPlay",CBeebies 3TPLAY
+http://103.174.195.62:8000/play/a0hp
+#EXTINF:-1 group-title="TataPlay",Cartoon Network HD+ 3TPLAY
+http://103.174.195.62:8000/play/a0db
+#EXTINF:-1 group-title="TataPlay",Colors Cineplex Bollywood 3TPLAY
+http://103.174.195.62:8000/play/a02m
+#EXTINF:-1 group-title="TataPlay",Colors Cineplex HD 3TPLAY
+http://103.174.195.62:8000/play/a0fk
+#EXTINF:-1 group-title="TataPlay",Colors HD 3TPLAY
+http://103.174.195.62:8000/play/a04b
+#EXTINF:-1 group-title="TataPlay",Colors Infinity HD 3TPLAY
+http://103.174.195.62:8000/play/a0cy
+#EXTINF:-1 group-title="TataPlay",Discovery HD 3TPLAY
+http://103.174.195.62:8000/play/a00o
+#EXTINF:-1 group-title="TataPlay",Discovery Kids 3TPLAY
+http://103.174.195.62:8000/play/a0do
+#EXTINF:-1 group-title="TataPlay",Discovery Science 3TPLAY
+http://103.174.195.62:8000/play/a00p
+#EXTINF:-1 group-title="TataPlay",Discovery Turbo 3TPLAY
+http://103.174.195.62:8000/play/a02i
+#EXTINF:-1 group-title="TataPlay",Disney Channel 3TPLAY
+http://103.174.195.62:8000/play/a06q
+#EXTINF:-1 group-title="TataPlay",Disney Channel HD 3TPLAY
+http://103.174.195.62:8000/play/a0cf
+#EXTINF:-1 group-title="TataPlay",Disney International HD 3TPLAY
+http://103.174.195.62:8000/play/a0d4
+#EXTINF:-1 group-title="TataPlay",Disney Junior 3TPLAY
+http://103.174.195.62:8000/play/a0eq
+#EXTINF:-1 group-title="TataPlay",Eurosport HD 3TPLAY
+http://103.174.195.62:8000/play/a00i
+#EXTINF:-1 group-title="TataPlay",History TV18 HD 3TPLAY
+http://103.174.195.62:8000/play/a003
+#EXTINF:-1 group-title="TataPlay",Hungama 3TPLAY
+http://103.174.195.62:8000/play/a0dj
+#EXTINF:-1 group-title="TataPlay",Investigation Discovery 3TPLAY
+http://103.174.195.62:8000/play/a00j
+#EXTINF:-1 group-title="TataPlay",MIRROR NOW 3TPLAY
+http://103.174.195.62:8000/play/a0hf
+#EXTINF:-1 group-title="TataPlay",MN+ HD 3TPLAY
+http://103.174.195.62:8000/play/a0ci
+#EXTINF:-1 group-title="TataPlay",MNX 3TPLAY
+http://103.174.195.62:8000/play/a0b3
+#EXTINF:-1 group-title="TataPlay",MNX HD 3TPLAY
+http://103.174.195.62:8000/play/a0cl
+#EXTINF:-1 group-title="TataPlay",MTV HD 3TPLAY
+http://103.174.195.62:8000/play/a00u
+#EXTINF:-1 group-title="TataPlay",Movies Now HD 3TPLAY
+http://103.174.195.62:8000/play/a02l
+#EXTINF:-1 group-title="TataPlay",NATIONAL GEOGRAPHIC HD 3TPLAY
+http://103.174.195.62:8000/play/a00f
+#EXTINF:-1 group-title="TataPlay",Nat Geo Wild HD 3TPLAY
+http://103.174.195.62:8000/play/a02p
+#EXTINF:-1 group-title="TataPlay",Nick 3TPLAY
+http://103.174.195.62:8000/play/a044
+#EXTINF:-1 group-title="TataPlay",Nick HD+ 3TPLAY
+http://103.174.195.62:8000/play/a0ch
+#EXTINF:-1 group-title="TataPlay",Nick Jr. 3TPLAY
+http://103.174.195.62:8000/play/a02d
+#EXTINF:-1 group-title="TataPlay",OSN PREMIER HD 3TPLAY
+http://103.174.195.62:8000/play/a0bb
+#EXTINF:-1 group-title="TataPlay",Pogo 3TPLAY
+http://103.174.195.62:8000/play/a0dp
+#EXTINF:-1 group-title="TataPlay",Romedy Now 3TPLAY
+http://103.174.195.62:8000/play/a00m
+#EXTINF:-1 group-title="TataPlay",SET HD 3TPLAY
+http://103.174.195.62:8000/play/a01w
+#EXTINF:-1 group-title="TataPlay",SKY CINEMA ACTION HD 3TPLAY
+http://103.174.195.62:8000/play/a0be
+#EXTINF:-1 group-title="TataPlay",SKY CINEMA FAMILY HD 3TPLAY
+http://103.174.195.62:8000/play/a0bg
+#EXTINF:-1 group-title="TataPlay",SONY BBC EARTH HD 3TPLAY
+http://103.174.195.62:8000/play/a005
+#EXTINF:-1 group-title="TataPlay",SONY MAX 2 3TPLAY
+http://103.174.195.62:8000/play/a0eg
+#EXTINF:-1 group-title="TataPlay",SONY MAX HD 3TPLAY
+http://103.174.195.62:8000/play/a06k
+#EXTINF:-1 group-title="TataPlay",SONY PIX HD 3TPLAY
+http://103.174.195.62:8000/play/a00x
+#EXTINF:-1 group-title="TataPlay",SONY SAB HD 3TPLAY
+http://103.174.195.62:8000/play/a03u
+#EXTINF:-1 group-title="TataPlay",SONY SPORTS TEN 1 3TPLAY
+http://103.174.195.62:8000/play/a06o
+#EXTINF:-1 group-title="TataPlay",SONY SPORTS TEN 2 HD 3TPLAY
+http://103.174.195.62:8000/play/a00v
+#EXTINF:-1 group-title="TataPlay",SONY SPORTS TEN 3 3TPLAY
+http://103.174.195.62:8000/play/a05o
+#EXTINF:-1 group-title="TataPlay",SONY SPORTS TEN 5 3TPLAY
+http://103.174.195.62:8000/play/a0gq
+#EXTINF:-1 group-title="TataPlay",SONY YAY! 3TPLAY
+http://103.174.195.62:8000/play/a0ei
+#EXTINF:-1 group-title="TataPlay",STAR GOLD HD 3TPLAY
+http://103.174.195.62:8000/play/a024
+#EXTINF:-1 group-title="TataPlay",STAR Movies HD 3TPLAY
+http://103.174.195.62:8000/play/a00z
+#EXTINF:-1 group-title="TataPlay",STAR Movies Select HD 3TPLAY
+http://103.174.195.62:8000/play/a05t
+#EXTINF:-1 group-title="TataPlay",STAR Plus HD 3TPLAY
+http://103.174.195.62:8000/play/a030
+#EXTINF:-1 group-title="TataPlay",Sonic Nickelodeon 3TPLAY
+http://103.174.195.62:8000/play/a02g
+#EXTINF:-1 group-title="TataPlay",Star Bharat 3TPLAY
+http://103.174.195.62:8000/play/a05n
+#EXTINF:-1 group-title="TataPlay",Star Gold 2 3TPLAY
+http://103.174.195.62:8000/play/a025
+#EXTINF:-1 group-title="TataPlay",Star Gold Romance 3TPLAY
+http://103.174.195.62:8000/play/a0gy
+#EXTINF:-1 group-title="TataPlay",Star Gold Select HD 3TPLAY
+http://103.174.195.62:8000/play/a006
+#EXTINF:-1 group-title="TataPlay",Star Gold Thrills 3TPLAY
+http://103.174.195.62:8000/play/a0hj
+#EXTINF:-1 group-title="TataPlay",Star Sports 1 HD 3TPLAY
+http://103.174.195.62:8000/play/a03q
+#EXTINF:-1 group-title="TataPlay",Star Sports 1 Hindi HD 3TPLAY
+http://103.174.195.62:8000/play/a06j
+#EXTINF:-1 group-title="TataPlay",Star Sports 2 HD 3TPLAY
+http://103.174.195.62:8000/play/a0dg
+#EXTINF:-1 group-title="TataPlay",Star Sports Select 1 HD 3TPLAY
+http://103.174.195.62:8000/play/a0gw
+#EXTINF:-1 group-title="TataPlay",Star Sports Select 2 HD 3TPLAY
+http://103.174.195.62:8000/play/a0gv
+#EXTINF:-1 group-title="TataPlay",TLC HD 3TPLAY
+http://103.174.195.62:8000/play/a02o
+#EXTINF:-1 group-title="TataPlay",Tata Play Bollywood Premiere HD 3TPLAY
+http://103.174.195.62:8000/play/a0g9
+#EXTINF:-1 group-title="TataPlay",Travelxp HD 3TPLAY
+http://103.174.195.62:8000/play/a0d3
+#EXTINF:-1 group-title="TataPlay",UNITED SPORTS1 HD 3TPLAY
+http://103.174.195.62:8000/play/a06n
+#EXTINF:-1 group-title="TataPlay",Unite8 Sports 2 HD 3TPLAY
+http://103.174.195.62:8000/play/a0ga
+#EXTINF:-1 group-title="TataPlay",Zee Bollywood 3TPLAY
+http://103.174.195.62:8000/play/a0eh
+#EXTINF:-1 group-title="TataPlay",Zee Cinema HD 3TPLAY
+http://103.174.195.62:8000/play/a0gu
+#EXTINF:-1 group-title="TataPlay",Zee Classic 3TPLAY
+http://103.174.195.62:8000/play/a0fg
+#EXTINF:-1 group-title="TataPlay",Zee Punjabi 3TPLAY
+http://103.174.195.62:8000/play/a0hg
+#EXTINF:-1 group-title="TataPlay",Zee TV HD 3TPLAY
+http://103.174.195.62:8000/play/a0fy
+#EXTINF:-1 group-title="TataPlay",Zee Zest HD 3TPLAY
+http://103.174.195.62:8000/play/a0cw
+#EXTINF:-1 group-title="TataPlay",Zing 3TPLAY
+http://103.174.195.62:8000/play/a0dm
 ▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬Channel 1▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬
 #EXTINF:-1 tvg-name="Wow Kidz" group-title="Channel 1",Wow Kidz
 https://yuppparoriglin.akamaized.net/181224/smil:wowkidzhindi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
